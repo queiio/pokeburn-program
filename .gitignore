@@ -1,0 +1,13 @@
+# build artifacts + the program keypair live here — NEVER publish
+target/
+node_modules/
+.anchor/
+test-ledger/
+.DS_Store
+*.log
+
+# never publish any secrets / env / keypairs
+*.env
+.env*
+**/*-keypair.json
+id.json
